@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>I Love You — 52 Languages</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Playfair+Display:wght@500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="scene">
+    <canvas id="portraitCanvas"></canvas>
+
+    <div class="hud-top">
+      <div class="hud-left">
+        <span class="hud-title">LOVE_LETTER</span>
+        <span class="hud-sub" id="wordStats">7,000+ words · 52 langs</span>
+      </div>
+      <div class="hud-right">
+        <span class="hud-zoom" id="zoomReadout">1.0×</span>
+      </div>
+    </div>
+
+    <div class="hud-hint" id="hudHint">
+      Gezdir: renk &amp; parıltı · Basılı tut / tekerlek: yakınlaştır
+    </div>
+  </main>
+
+  <script src="languages.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
